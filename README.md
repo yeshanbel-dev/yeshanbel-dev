@@ -1,4 +1,4 @@
-# Hi, I'm Shanbel Nigru! 👋
+# Hi, I'm Yehanbel Nigru! 👋
 
 I'm an aspiring **Full-Stack Web Developer** based in Ethiopia. I am deeply passionate about building scalable, high-impact technology solutions. Currently, I am actively learning and advancing through Phase 3 of the Full-Stack Application Development program using materials from Evangadi Tech.
 
